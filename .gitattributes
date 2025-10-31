@@ -1,1 +1,2 @@
 outputs/finetuned_20k_model/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
+outputs/finetuned_model/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
